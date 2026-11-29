@@ -2,6 +2,9 @@
 title: "GTA VI quebra recordes de streaming: 125 milhões de horas assistidas em 24 horas"
 date: 2026-11-29 06:40:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-bate-recorde-de-streaming-125-milhoes-de-horas.png"
+cover_credit: "Imagem: Streams Charts"
+cover_credit_url: "https://streamscharts.com/news/gta-6-day1-recap"
 featured: false
 especulacao: false
 cover_text: "125M"
@@ -14,8 +17,14 @@ galeria:
   - pagina: "https://www.invenglobal.com/articles/28854/gta-vi-sets-livestreaming-records-with-791m-peak-viewers-on-launch-day"
     fonte: "Inven Global"
     legenda: "Cobertura dos recordes de audiência no dia do lançamento"
+    src: "/assets/img/posts/gta-vi-bate-recorde-de-streaming-125-milhoes-de-horas-1.jpg"
+    credito: "Imagem: Inven Global"
+    credito_url: "https://www.invenglobal.com/articles/28854/gta-vi-sets-livestreaming-records-with-791m-peak-viewers-on-launch-day"
   - busca: "Miami Beach Ocean Drive night"
     legenda: "Miami Beach, inspiração para o clima de Vice City"
+    src: "/assets/img/posts/gta-vi-bate-recorde-de-streaming-125-milhoes-de-horas-2.jpg"
+    credito: "Foto: Photograph: Radomianin / Public domain via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg"
 description: "Dados da Streams Charts mostram que GTA VI somou 125 milhões de horas assistidas em 24 horas e passou de 7,9 milhões de espectadores ao mesmo tempo, um recorde para lançamentos."
 tags: [streaming, twitch, youtube, recorde, gta-vi]
 fontes:

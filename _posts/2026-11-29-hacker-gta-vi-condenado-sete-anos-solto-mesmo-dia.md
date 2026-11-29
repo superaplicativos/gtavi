@@ -2,6 +2,9 @@
 title: "Hacker que vazou GTA VI em 2022 é condenado a 7 anos, mas sai livre no mesmo dia"
 date: 2026-11-29 07:05:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/hacker-gta-vi-condenado-sete-anos-solto-mesmo-dia.jpg"
+cover_credit: "Imagem: Kotaku"
+cover_credit_url: "https://kotaku.com/grand-theft-auto-6-gta-6-hacker-sentence-warning-rockstar-2000759580"
 featured: true
 especulacao: false
 cover_text: "Hacker"
@@ -14,8 +17,14 @@ galeria:
   - pagina: "https://www.dexerto.com/gta/gta-6-hacker-released-from-prison-after-judge-warns-him-not-to-do-it-again-3430673/"
     fonte: "Dexerto"
     legenda: "Cobertura da soltura do hacker após a sentença"
+    src: "/assets/img/posts/hacker-gta-vi-condenado-sete-anos-solto-mesmo-dia-1.jpg"
+    credito: "Imagem: Dexerto"
+    credito_url: "https://www.dexerto.com/gta/gta-6-hacker-released-from-prison-after-judge-warns-him-not-to-do-it-again-3430673/"
   - busca: "Miami skyline night"
     legenda: "Miami, uma das inspirações visuais de Vice City"
+    src: "/assets/img/posts/hacker-gta-vi-condenado-sete-anos-solto-mesmo-dia-2.jpg"
+    credito: "Foto: Dori / CC BY-SA 3.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Downtown_Miami_skyline_20100305.jpg"
 description: "Arion Kurtaj, o hacker do vazamento de GTA VI em 2022, levou 7 anos de pena, mas já cumpriu quase tudo e saiu em liberdade condicional no mesmo dia. Entenda o caso."
 tags: [hacker, vazamento, justica, rockstar, gta-vi]
 fontes:
