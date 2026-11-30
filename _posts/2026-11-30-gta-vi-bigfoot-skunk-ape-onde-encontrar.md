@@ -2,6 +2,9 @@
 title: "GTA VI: onde achar o Bigfoot (Skunk Ape) e como começar a missão do Kirk"
 date: 2026-11-30 07:00:00 -0300
 categoria: easter-eggs
+cover: "/assets/img/posts/gta-vi-bigfoot-skunk-ape-onde-encontrar.jpg"
+cover_credit: "Imagem: PowerPyx"
+cover_credit_url: "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/"
 featured: true
 especulacao: false
 cover_text: "Bigfoot"
@@ -14,8 +17,14 @@ galeria:
   - pagina: "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/"
     fonte: "Dexerto"
     legenda: "O guia do Skunk Ape, o Bigfoot de Leonida"
+    src: "/assets/img/posts/gta-vi-bigfoot-skunk-ape-onde-encontrar-1.jpg"
+    credito: "Imagem: Dexerto"
+    credito_url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/"
   - busca: "Everglades airboat"
     legenda: "Os pântanos da Flórida, inspiração para Leonida"
+    src: "/assets/img/posts/gta-vi-bigfoot-skunk-ape-onde-encontrar-2.jpg"
+    credito: "Foto: User:Cacophony / CC BY 2.5 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Everglades-airboat_(cropped).jpg"
 description: "Bigfoot existe em GTA VI e aparece como o Skunk Ape nos pântanos de Leonida. Veja onde achar o boneco de galhos, como chamar o Kirk e como seguir a missão."
 tags: [bigfoot, skunk-ape, easter-eggs, kirk, leonida, gta-vi]
 fontes:
