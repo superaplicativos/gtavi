@@ -1,7 +1,9 @@
 # Faixa de "Urgente" que rola no topo do site. 4 a 8 itens curtos (até ~90 caracteres).
 # Atualize todo dia junto com o post novo. `url` é opcional (caminho relativo, sem baseurl).
-updated: "2026-11-29"
+updated: "2026-11-30"
 items:
+  - text: "Bigfoot existe em GTA VI: onde achar o Skunk Ape e a missão do Kirk"
+    url: /2026/11/30/gta-vi-bigfoot-skunk-ape-onde-encontrar/
   - text: "Hacker do vazamento de GTA VI pega 7 anos, mas sai livre no mesmo dia"
     url: /2026/11/29/hacker-gta-vi-condenado-sete-anos-solto-mesmo-dia/
   - text: "GTA VI bate recorde de streaming: 125 milhões de horas em 24 horas"
@@ -16,5 +18,3 @@ items:
     url: /2026/11/26/gta-vi-portal-secreto-vice-city-malibu-club/
   - text: "Take-Two derruba projeto de fãs que tentava levar GTA VI para o PC"
     url: /2026/11/25/take-two-derruba-port-nao-oficial-gta-vi-pc/
-  - text: "Primeiro patch de GTA VI traz 7 correções e nenhum conteúdo novo"
-    url: /2026/11/24/gta-vi-primeiro-patch-01-002-002-o-que-corrige/
