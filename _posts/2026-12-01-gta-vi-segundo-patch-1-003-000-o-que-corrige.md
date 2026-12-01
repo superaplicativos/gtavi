@@ -2,6 +2,9 @@
 title: "Segundo patch de GTA VI chegou: missões travadas, clima preso e travamentos corrigidos"
 date: 2026-12-01 07:00:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-segundo-patch-1-003-000-o-que-corrige.jpg"
+cover_credit: "Imagem: Vice"
+cover_credit_url: "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/"
 featured: true
 especulacao: false
 cover_text: "Patch 2"
@@ -16,6 +19,9 @@ galeria:
     legenda: "A cobertura do patch que mexe em missões, clima e Xbox"
   - busca: "Miami storm clouds beach"
     legenda: "Tempestade em Miami, o tipo de clima que o patch tenta destravar no jogo"
+    src: "/assets/img/posts/gta-vi-segundo-patch-1-003-000-o-que-corrige-2.jpg"
+    credito: "Foto: katgrigg / CC BY-SA 3.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Storm_over_Miami_Beach.jpg"
 description: "O patch 1.003.000 de GTA VI saiu em 30 de novembro. Veja o que ele corrige: missões travadas, clima preso, crashes, áudio e problema de frame rate no Xbox."
 tags: [gta-vi, patch, atualizacao, bugs, ps5, xbox]
 fontes:
