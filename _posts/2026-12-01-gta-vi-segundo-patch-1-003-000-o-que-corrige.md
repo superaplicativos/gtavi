@@ -17,6 +17,8 @@ galeria:
   - pagina: "https://kicksandgrips.com/news/gta-vi-patch-fixes-blocked-missions-stuck-weather-and-xbox-frame-rates"
     fonte: "Kicks and Grips"
     legenda: "A cobertura do patch que mexe em missões, clima e Xbox"
+    src: "/assets/img/posts/gta-vi-segundo-patch-1-003-000-o-que-corrige-1.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
   - busca: "Miami storm clouds beach"
     legenda: "Tempestade em Miami, o tipo de clima que o patch tenta destravar no jogo"
     src: "/assets/img/posts/gta-vi-segundo-patch-1-003-000-o-que-corrige-2.jpg"

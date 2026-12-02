@@ -2,6 +2,9 @@
 title: "GTA VI 100% e Platina: o que já se sabe sobre o checklist e o tempo necessário"
 date: 2026-12-02 07:00:00 -0300
 categoria: dicas
+cover: "/assets/img/posts/gta-vi-100-por-cento-platina-guia-o-que-se-sabe.jpg"
+cover_credit: "Imagem: GGRecon"
+cover_credit_url: "https://www.ggrecon.com/articles/gta-6-trophies-achievements-list-platinum/"
 featured: true
 especulacao: false
 cover_text: "100%"
@@ -14,8 +17,14 @@ galeria:
   - pagina: "https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
     fonte: "GTABase"
     legenda: "Guia de 100% com checklist interativo"
+    src: "/assets/img/posts/gta-vi-100-por-cento-platina-guia-o-que-se-sabe-1.jpg"
+    credito: "Imagem: GTABase"
+    credito_url: "https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
   - busca: "Everglades airboat"
     legenda: "Os pântanos da Flórida, inspiração para o mapa de Leonida"
+    src: "/assets/img/posts/gta-vi-100-por-cento-platina-guia-o-que-se-sabe-2.jpg"
+    credito: "Foto: User:Cacophony / CC BY 2.5 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Everglades-airboat_(cropped).jpg"
 description: "Quer a Platina de GTA VI? Veja o que os guias dizem sobre o checklist de 100%, o que não se perde de vez, os troféus e por que as estimativas de horas variam tanto."
 tags: [gta-vi, platina, trofeus, 100-por-cento, guia, checklist]
 fontes:
