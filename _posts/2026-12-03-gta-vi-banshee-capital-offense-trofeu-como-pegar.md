@@ -2,6 +2,9 @@
 title: "GTA VI: como roubar a Banshee da vitrine e ganhar o troféu Capital Offense"
 date: 2026-12-03 07:00:00 -0300
 categoria: easter-eggs
+cover: "/assets/img/posts/gta-vi-banshee-capital-offense-trofeu-como-pegar.jpg"
+cover_credit: "Imagem: pcgamer.com"
+cover_credit_url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bravado-banshee-location/"
 featured: true
 especulacao: false
 cover_text: "Banshee"
@@ -14,8 +17,13 @@ galeria:
   - pagina: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bravado-banshee-location/"
     fonte: "PC Gamer"
     legenda: "A Banshee azul e o local da concessionária no guia do PC Gamer"
+    src: "/assets/img/posts/gta-vi-banshee-capital-offense-trofeu-como-pegar-1.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
   - busca: "Miami Beach Ocean Drive night"
     legenda: "Ruas de Miami inspiram a Vice City de GTA VI"
+    src: "/assets/img/posts/gta-vi-banshee-capital-offense-trofeu-como-pegar-2.jpg"
+    credito: "Foto: Photograph: Radomianin / Public domain via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg"
 description: "GTA VI traz de volta a piada de GTA III: roubar a Banshee da vitrine e sair pelo vidro rende o troféu Capital Offense. Veja onde fica, o que precisa e os detalhes não confirmados."
 tags: [gta-vi, banshee, capital-offense, trofeu, easter-eggs, gta-iii]
 fontes:
