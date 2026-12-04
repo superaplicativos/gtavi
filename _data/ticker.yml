@@ -1,7 +1,11 @@
 # Faixa de "Urgente" que rola no topo do site. 4 a 8 itens curtos (até ~90 caracteres).
 # Atualize todo dia junto com o post novo. `url` é opcional (caminho relativo, sem baseurl).
-updated: "2026-12-03"
+updated: "2026-12-04"
 items:
+  - text: "Patch 1.003 de GTA VI tem mudanças fora das notas: roubo mais rápido e modo foto"
+    url: /2026/12/04/gta-vi-patch-1-003-mudancas-escondidas-roubo-modo-foto/
+  - text: "Senha do laptop do Capítulo 3 libera garagem secreta e carro grátis em La Perle"
+    url: /2026/12/04/gta-vi-senha-laptop-capitulo-3-garagem-la-perle-growler/
   - text: "Banshee de GTA III volta em GTA VI: roube da vitrine e ganhe o troféu Capital Offense"
     url: /2026/12/03/gta-vi-banshee-capital-offense-trofeu-como-pegar/
   - text: "GTA VI 100% e Platina: o que se sabe sobre checklist, troféus e horas"
@@ -14,7 +18,3 @@ items:
     url: /2026/11/29/hacker-gta-vi-condenado-sete-anos-solto-mesmo-dia/
   - text: "GTA VI bate recorde de streaming: 125 milhões de horas em 24 horas"
     url: /2026/11/29/gta-vi-bate-recorde-de-streaming-125-milhoes-de-horas/
-  - text: "Ovo no topo de torre de rádio esconde cutscene secreta em GTA VI"
-    url: /2026/11/28/gta-vi-easter-egg-ovo-torre-cutscene-secreta/
-  - text: "GTA Online segue com suporte após GTA VI, diz a Take-Two; online novo sem data"
-    url: /2026/11/27/gta-online-continua-depois-gta-vi-o-que-take-two-confirmou/
