@@ -2,6 +2,9 @@
 title: "GTA VI: senha do laptop do Capítulo 3 libera garagem secreta e um carro grátis em La Perle"
 date: 2026-12-04 06:30:00 -0300
 categoria: dicas
+cover: "/assets/img/posts/gta-vi-senha-laptop-capitulo-3-garagem-la-perle-growler.jpg"
+cover_credit: "Imagem: Dexerto"
+cover_credit_url: "https://www.dexerto.com/wikis/gta-6/where-to-find-aunties-place/"
 featured: false
 especulacao: false
 cover_text: "Growler"
@@ -14,8 +17,14 @@ galeria:
   - pagina: "https://pcgamer.com/au/games/grand-theft-auto/gta-6-laptop-password-aunties-place-la-perle"
     fonte: "PC Gamer"
     legenda: "O guia do PC Gamer mostra o caminho até Auntie's Place em La Perle"
+    src: "/assets/img/posts/gta-vi-senha-laptop-capitulo-3-garagem-la-perle-growler-1.jpg"
+    credito: "Imagem: PC Gamer"
+    credito_url: "https://pcgamer.com/au/games/grand-theft-auto/gta-6-laptop-password-aunties-place-la-perle"
   - busca: "Miami Beach Ocean Drive night"
     legenda: "Ruas de Miami inspiram a Vice City de GTA VI"
+    src: "/assets/img/posts/gta-vi-senha-laptop-capitulo-3-garagem-la-perle-growler-2.jpg"
+    credito: "Foto: Photograph: Radomianin / Public domain via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg"
 description: "Guia do puzzle do laptop no apartamento do Capítulo 3 de GTA VI: a senha, o código da garagem em La Perle e o carro grátis. Faça antes que o capítulo acabe."
 tags: [gta-vi, capitulo-3, laptop, senha, growler, dicas]
 fontes:

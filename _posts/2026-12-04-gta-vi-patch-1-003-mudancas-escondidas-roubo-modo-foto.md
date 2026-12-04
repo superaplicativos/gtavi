@@ -2,6 +2,9 @@
 title: "Patch 1.003 de GTA VI tem mudanças que ficaram fora das notas: roubos mais rápidos e modo foto"
 date: 2026-12-04 07:00:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-patch-1-003-mudancas-escondidas-roubo-modo-foto.jpg"
+cover_credit: "Imagem: Critical Hits"
+cover_credit_url: "https://criticalhits.com.br/games/gta-6-ganha-melhorias-em-roubos-e-no-modo-foto-na-atualizacao-1-003/"
 featured: true
 especulacao: false
 cover_text: "Patch 1.003"
@@ -14,8 +17,13 @@ galeria:
   - pagina: "https://insider-gaming.com/gta-6-patch-notes-today-update/"
     fonte: "Insider Gaming"
     legenda: "Notas do patch 1.003.000 cobertas pelo Insider Gaming"
+    src: "/assets/img/posts/gta-vi-patch-1-003-mudancas-escondidas-roubo-modo-foto-1.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
   - busca: "Miami Beach Ocean Drive night"
     legenda: "Ruas de Miami inspiram a Vice City de GTA VI"
+    src: "/assets/img/posts/gta-vi-patch-1-003-mudancas-escondidas-roubo-modo-foto-2.jpg"
+    credito: "Foto: Photograph: Radomianin / Public domain via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg"
 description: "Jogadores acharam duas mudanças do patch 1.003.000 de GTA VI que não estão nas notas: roubo a lojas sem espera na ameaça e câmera mais próxima no modo foto. Veja o que se sabe."
 tags: [gta-vi, patch, atualizacao, modo-foto, roubos, notas-do-patch]
 fontes:
