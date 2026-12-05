@@ -2,6 +2,9 @@
 title: "Glitch de dinheiro em GTA VI: como funciona a bolsa de loot, o que os portais testaram e o risco de patch"
 date: 2026-12-05 06:00:00 -0300
 categoria: dicas
+cover: "/assets/img/posts/gta-vi-glitch-dinheiro-stash-bag-vale-a-pena.jpg"
+cover_credit: "Imagem: PC Gamer"
+cover_credit_url: "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/"
 featured: false
 especulacao: false
 cover_text: "Grana"
@@ -13,8 +16,14 @@ cover_prompt: "a pile of cash in a duffel bag on the hood of a pink sports car a
 galeria:
   - busca: "Everglades airboat"
     legenda: "As áreas de pântano da Flórida inspiram o interior de Leonida"
+    src: "/assets/img/posts/gta-vi-glitch-dinheiro-stash-bag-vale-a-pena-1.jpg"
+    credito: "Foto: User:Cacophony / CC BY 2.5 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Everglades-airboat_(cropped).jpg"
   - busca: "Miami skyline night"
     legenda: "Dinheiro fácil é bom, mas jogar a história também é"
+    src: "/assets/img/posts/gta-vi-glitch-dinheiro-stash-bag-vale-a-pena-2.jpg"
+    credito: "Foto: Dori / CC BY-SA 3.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Downtown_Miami_skyline_20100305.jpg"
 description: "Portais testaram um glitch de dinheiro em GTA VI com bolsas de loot. Veja como ele funciona, por que os valores variam, os cuidados com golpes e o risco de um patch tirar tudo."
 tags: [gta-vi, dinheiro, glitch, stash-bag, dicas, patch]
 fontes:

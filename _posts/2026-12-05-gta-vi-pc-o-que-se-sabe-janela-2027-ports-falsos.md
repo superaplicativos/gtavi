@@ -2,6 +2,9 @@
 title: "GTA VI no PC: o que é fato, o que é rumor e por que os downloads que circulam são perigosos"
 date: 2026-12-05 07:00:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-pc-o-que-se-sabe-janela-2027-ports-falsos.jpg"
+cover_credit: "Imagem: VGC"
+cover_credit_url: "https://www.videogameschronicle.com/news/unofficial-gta-6-pc-ports-are-already-getting-shut-down/"
 featured: true
 especulacao: false
 cover_text: "PC"
@@ -13,8 +16,14 @@ cover_prompt: "a gaming PC with glowing neon lights on a desk facing a window wi
 galeria:
   - busca: "Miami Beach Ocean Drive night"
     legenda: "Neon e palmeiras: o clima que todo mundo quer ver no monitor do PC"
+    src: "/assets/img/posts/gta-vi-pc-o-que-se-sabe-janela-2027-ports-falsos-1.jpg"
+    credito: "Foto: Photograph: Radomianin / Public domain via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg"
   - busca: "Florida Keys bridge"
     legenda: "As estradas da Flórida inspiram o mapa de Leonida"
+    src: "/assets/img/posts/gta-vi-pc-o-que-se-sabe-janela-2027-ports-falsos-2.jpg"
+    credito: "Foto: Sheeba Samuel / CC BY-SA 4.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Bahia_Honda_Rail_Bridge_Florida_Keys.jpg"
 description: "GTA VI ainda não tem versão de PC anunciada. Veja o que é confirmado, o rumor do primeiro trimestre de 2027 e por que os downloads piratas são golpe ou risco de vírus."
 tags: [gta-vi, pc, take-two, pirataria, zelnick, rumor]
 fontes:
