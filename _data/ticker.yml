@@ -1,7 +1,11 @@
 # Faixa de "Urgente" que rola no topo do site. 4 a 8 itens curtos (até ~90 caracteres).
 # Atualize todo dia junto com o post novo. `url` é opcional (caminho relativo, sem baseurl).
-updated: "2026-12-04"
+updated: "2026-12-05"
 items:
+  - text: "GTA VI no PC: o que é fato, o que é rumor e por que os downloads são perigosos"
+    url: /2026/12/05/gta-vi-pc-o-que-se-sabe-janela-2027-ports-falsos/
+  - text: "Glitch de dinheiro em GTA VI: como funciona a bolsa de loot e o risco de patch"
+    url: /2026/12/05/gta-vi-glitch-dinheiro-stash-bag-vale-a-pena/
   - text: "Patch 1.003 de GTA VI tem mudanças fora das notas: roubo mais rápido e modo foto"
     url: /2026/12/04/gta-vi-patch-1-003-mudancas-escondidas-roubo-modo-foto/
   - text: "Senha do laptop do Capítulo 3 libera garagem secreta e carro grátis em La Perle"
@@ -14,7 +18,3 @@ items:
     url: /2026/12/01/gta-vi-segundo-patch-1-003-000-o-que-corrige/
   - text: "Bigfoot existe em GTA VI: onde achar o Skunk Ape e a missão do Kirk"
     url: /2026/11/30/gta-vi-bigfoot-skunk-ape-onde-encontrar/
-  - text: "Hacker do vazamento de GTA VI pega 7 anos, mas sai livre no mesmo dia"
-    url: /2026/11/29/hacker-gta-vi-condenado-sete-anos-solto-mesmo-dia/
-  - text: "GTA VI bate recorde de streaming: 125 milhões de horas em 24 horas"
-    url: /2026/11/29/gta-vi-bate-recorde-de-streaming-125-milhoes-de-horas/
