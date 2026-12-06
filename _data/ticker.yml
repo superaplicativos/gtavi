@@ -1,7 +1,9 @@
 # Faixa de "Urgente" que rola no topo do site. 4 a 8 itens curtos (até ~90 caracteres).
 # Atualize todo dia junto com o post novo. `url` é opcional (caminho relativo, sem baseurl).
-updated: "2026-12-05"
+updated: "2026-12-06"
 items:
+  - text: "Trilha original de GTA VI feita pelo Justice chega dia 11 de dezembro"
+    url: /2026/12/06/gta-vi-trilha-original-justice-11-de-dezembro-o-que-esperar/
   - text: "GTA VI no PC: o que é fato, o que é rumor e por que os downloads são perigosos"
     url: /2026/12/05/gta-vi-pc-o-que-se-sabe-janela-2027-ports-falsos/
   - text: "Glitch de dinheiro em GTA VI: como funciona a bolsa de loot e o risco de patch"
@@ -16,5 +18,3 @@ items:
     url: /2026/12/02/gta-vi-100-por-cento-platina-guia-o-que-se-sabe/
   - text: "Segundo patch de GTA VI corrige missões travadas, clima preso e crashes"
     url: /2026/12/01/gta-vi-segundo-patch-1-003-000-o-que-corrige/
-  - text: "Bigfoot existe em GTA VI: onde achar o Skunk Ape e a missão do Kirk"
-    url: /2026/11/30/gta-vi-bigfoot-skunk-ape-onde-encontrar/
