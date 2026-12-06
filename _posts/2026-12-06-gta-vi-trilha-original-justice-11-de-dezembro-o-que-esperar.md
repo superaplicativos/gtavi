@@ -2,6 +2,9 @@
 title: "Trilha original de GTA VI feita pelo Justice chega dia 11 de dezembro: o que esperar"
 date: 2026-12-06 07:00:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-trilha-original-justice-11-de-dezembro-o-que-esperar.jpg"
+cover_credit: "Imagem: Beebom"
+cover_credit_url: "https://beebom.com/gta-6-original-score-album-justice-editions-price/"
 featured: true
 especulacao: false
 cover_text: "Justice"
@@ -13,8 +16,14 @@ cover_prompt: "vinyl records and headphones on a neon-lit Miami balcony at night
 galeria:
   - busca: "Ocean Drive Miami Beach neon"
     legenda: "Neon e noite quente: o clima que a trilha tenta passar"
+    src: "/assets/img/posts/gta-vi-trilha-original-justice-11-de-dezembro-o-que-esperar-1.jpg"
+    credito: "Foto: Photograph: Radomianin / Public domain via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg"
   - busca: "Florida Keys bridge"
     legenda: "Estrada aberta na Flórida, inspiração para as viagens em Leonida"
+    src: "/assets/img/posts/gta-vi-trilha-original-justice-11-de-dezembro-o-que-esperar-2.jpg"
+    credito: "Foto: Sheeba Samuel / CC BY-SA 4.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Bahia_Honda_Rail_Bridge_Florida_Keys.jpg"
 description: "A trilha original de GTA VI, assinada pela dupla francesa Justice, sai em 11 de dezembro em streaming, CD e vinil. Veja quantas faixas tem, o single Pusher e a diferença para The Album."
 tags: [gta-vi, trilha-sonora, justice, musica, pusher, original-score]
 fontes:
