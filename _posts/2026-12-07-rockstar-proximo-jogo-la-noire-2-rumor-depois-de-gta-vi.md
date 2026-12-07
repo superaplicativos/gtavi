@@ -2,6 +2,9 @@
 title: "Qual é o próximo jogo da Rockstar depois de GTA VI? Rumor de L.A. Noire 2 volta e ex-diretor duvida de Red Dead 3"
 date: 2026-12-07 06:00:00 -0300
 categoria: gta-vii
+cover: "/assets/img/posts/rockstar-proximo-jogo-la-noire-2-rumor-depois-de-gta-vi.jpg"
+cover_credit: "Imagem: Push Square"
+cover_credit_url: "https://www.pushsquare.com/news/2026/11/rumour-la-noire-2-is-rockstars-next-game"
 featured: false
 especulacao: true
 cover_text: "Próximo"
@@ -13,8 +16,14 @@ cover_prompt: "cinematic noir city street at night, 1960s style, foggy hills and
 galeria:
   - busca: "San Francisco Golden Gate Bridge fog"
     legenda: "San Francisco seria o cenário citado no rumor, ainda não confirmado"
+    src: "/assets/img/posts/rockstar-proximo-jogo-la-noire-2-rumor-depois-de-gta-vi-1.jpg"
+    credito: "Foto: Dietmar Rabich / CC BY-SA 4.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Golden_Gate_Bridge_--_2022_--_3023_(bw).jpg"
   - busca: "Los Angeles skyline night"
     legenda: "Los Angeles, cenário do primeiro L.A. Noire"
+    src: "/assets/img/posts/rockstar-proximo-jogo-la-noire-2-rumor-depois-de-gta-vi-2.jpg"
+    credito: "Foto: Ron Reiring / CC BY-SA 2.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Los_Angeles_and_skyline_at_night,_California,_U.S.jpg"
 description: "Depois do lançamento de GTA VI, um rumor antigo sobre L.A. Noire 2 voltou, e um ex-diretor da Rockstar duvida de Red Dead 3. Veja o que é rumor e o que é fato."
 tags: [gta-vii, rockstar, la-noire-2, red-dead-redemption-3, rumor, proximo-jogo]
 fontes:

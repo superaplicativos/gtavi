@@ -2,6 +2,9 @@
 title: "GTA Online de GTA VI por 40 dólares? O vazamento que circula e por que ele ainda não é confiável"
 date: 2026-12-07 07:00:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-online-vazamento-40-dolares-avulso-o-que-se-sabe.jpg"
+cover_credit: "Imagem: en.3dmgame.com"
+cover_credit_url: "https://en.3dmgame.com/news/12745"
 featured: true
 especulacao: true
 cover_text: "US$ 40"
@@ -13,8 +16,14 @@ cover_prompt: "cinematic neon-lit Miami style beach city at night, a glowing pri
 galeria:
   - busca: "Miami Beach Ocean Drive night"
     legenda: "Ocean Drive, em Miami, uma das inspirações visuais da série"
+    src: "/assets/img/posts/gta-vi-online-vazamento-40-dolares-avulso-o-que-se-sabe-1.jpg"
+    credito: "Foto: Photograph: Radomianin / Public domain via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg"
   - busca: "Florida Keys bridge"
     legenda: "As Keys da Flórida, outra referência para Leonida"
+    src: "/assets/img/posts/gta-vi-online-vazamento-40-dolares-avulso-o-que-se-sabe-2.jpg"
+    credito: "Foto: Sheeba Samuel / CC BY-SA 4.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Bahia_Honda_Rail_Bridge_Florida_Keys.jpg"
 description: "Um vazamento diz que o online de GTA VI sairia separado por 40 dólares. A Rockstar não confirmou nada. Veja o que foi dito, o que não bate e como não cair em fake."
 tags: [gta-vi, gta-online, vazamento, rumor, preco, multiplayer]
 fontes:
