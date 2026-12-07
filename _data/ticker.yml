@@ -1,7 +1,11 @@
 # Faixa de "Urgente" que rola no topo do site. 4 a 8 itens curtos (até ~90 caracteres).
 # Atualize todo dia junto com o post novo. `url` é opcional (caminho relativo, sem baseurl).
-updated: "2026-12-06"
+updated: "2026-12-07"
 items:
+  - text: "GTA Online avulso por 40 dólares? Vazamento circula, mas Rockstar não confirmou"
+    url: /2026/12/07/gta-vi-online-vazamento-40-dolares-avulso-o-que-se-sabe/
+  - text: "Próximo jogo da Rockstar: rumor de L.A. Noire 2 volta, ex-diretor duvida de Red Dead 3"
+    url: /2026/12/07/rockstar-proximo-jogo-la-noire-2-rumor-depois-de-gta-vi/
   - text: "Trilha original de GTA VI feita pelo Justice chega dia 11 de dezembro"
     url: /2026/12/06/gta-vi-trilha-original-justice-11-de-dezembro-o-que-esperar/
   - text: "GTA VI no PC: o que é fato, o que é rumor e por que os downloads são perigosos"
@@ -14,7 +18,3 @@ items:
     url: /2026/12/04/gta-vi-senha-laptop-capitulo-3-garagem-la-perle-growler/
   - text: "Banshee de GTA III volta em GTA VI: roube da vitrine e ganhe o troféu Capital Offense"
     url: /2026/12/03/gta-vi-banshee-capital-offense-trofeu-como-pegar/
-  - text: "GTA VI 100% e Platina: o que se sabe sobre checklist, troféus e horas"
-    url: /2026/12/02/gta-vi-100-por-cento-platina-guia-o-que-se-sabe/
-  - text: "Segundo patch de GTA VI corrige missões travadas, clima preso e crashes"
-    url: /2026/12/01/gta-vi-segundo-patch-1-003-000-o-que-corrige/
