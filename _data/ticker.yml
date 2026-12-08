@@ -1,7 +1,9 @@
 # Faixa de "Urgente" que rola no topo do site. 4 a 8 itens curtos (até ~90 caracteres).
 # Atualize todo dia junto com o post novo. `url` é opcional (caminho relativo, sem baseurl).
-updated: "2026-12-07"
+updated: "2026-12-08"
 items:
+  - text: "GTA VI sem dardos e boliche: Rockstar diz que faltou tempo para fazer direito"
+    url: /2026/12/08/gta-vi-sem-dardos-e-boliche-rockstar-explica/
   - text: "GTA Online avulso por 40 dólares? Vazamento circula, mas Rockstar não confirmou"
     url: /2026/12/07/gta-vi-online-vazamento-40-dolares-avulso-o-que-se-sabe/
   - text: "Próximo jogo da Rockstar: rumor de L.A. Noire 2 volta, ex-diretor duvida de Red Dead 3"
@@ -16,5 +18,3 @@ items:
     url: /2026/12/04/gta-vi-patch-1-003-mudancas-escondidas-roubo-modo-foto/
   - text: "Senha do laptop do Capítulo 3 libera garagem secreta e carro grátis em La Perle"
     url: /2026/12/04/gta-vi-senha-laptop-capitulo-3-garagem-la-perle-growler/
-  - text: "Banshee de GTA III volta em GTA VI: roube da vitrine e ganhe o troféu Capital Offense"
-    url: /2026/12/03/gta-vi-banshee-capital-offense-trofeu-como-pegar/
