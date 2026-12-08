@@ -2,6 +2,9 @@
 title: "GTA VI sem dardos e sem boliche: o que a Rockstar disse sobre as atividades que ficaram de fora"
 date: 2026-12-08 07:00:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-sem-dardos-e-boliche-rockstar-explica.jpg"
+cover_credit: "Imagem: VGC"
+cover_credit_url: "https://www.videogameschronicle.com/news/rockstar-explains-why-you-cant-play-darts-in-gta-6-we-dont-have-unlimited-time/"
 featured: true
 especulacao: false
 cover_text: "Dardos"
@@ -13,8 +16,14 @@ cover_prompt: "neon-lit retro bar interior in Florida at night, empty dartboard 
 galeria:
   - busca: "Florida Keys bridge"
     legenda: "As estradas da Flórida inspiram Leonida, mas nem toda atividade clássica entrou"
+    src: "/assets/img/posts/gta-vi-sem-dardos-e-boliche-rockstar-explica-1.jpg"
+    credito: "Foto: Sheeba Samuel / CC BY-SA 4.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Bahia_Honda_Rail_Bridge_Florida_Keys.jpg"
   - busca: "Miami skyline night"
     legenda: "Miami à noite, uma das inspirações do mapa"
+    src: "/assets/img/posts/gta-vi-sem-dardos-e-boliche-rockstar-explica-2.jpg"
+    credito: "Foto: Dori / CC BY-SA 3.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Downtown_Miami_skyline_20100305.jpg"
 description: "Rob Nelson, da Rockstar, explicou por que GTA VI não tem dardos nem boliche jogáveis: faltou tempo para deixar tudo no nível certo. Veja o que entrou e o que ficou de fora."
 tags: [gta-vi, dardos, boliche, minigames, rob-nelson, atividades]
 fontes:
