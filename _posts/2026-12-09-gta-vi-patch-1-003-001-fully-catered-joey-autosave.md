@@ -2,6 +2,9 @@
 title: "Patch 1.003.001 de GTA VI chegou: Fully Catered, loja do Joey, autosave e nível de procurado"
 date: 2026-12-09 07:00:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-patch-1-003-001-fully-catered-joey-autosave.jpg"
+cover_credit: "Imagem: Push Square"
+cover_credit_url: "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here"
 featured: true
 especulacao: false
 cover_text: "Patch 3"
@@ -14,8 +17,14 @@ galeria:
   - pagina: "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/"
     fonte: "Vice"
     legenda: "A cobertura do patch 1.003.001 no Vice"
+    src: "/assets/img/posts/gta-vi-patch-1-003-001-fully-catered-joey-autosave-1.jpg"
+    credito: "Imagem: Vice"
+    credito_url: "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/"
   - busca: "Miami Beach Ocean Drive night"
     legenda: "Miami à noite, o tipo de cenário que inspira Leonida"
+    src: "/assets/img/posts/gta-vi-patch-1-003-001-fully-catered-joey-autosave-2.jpg"
+    credito: "Foto: Photograph: Radomianin / Public domain via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg"
 description: "O patch 1.003.001 de GTA VI saiu em 8 de dezembro. Veja o que ele corrige: missão Fully Catered, loja do Joey, autosave, nível de procurado e efeito de calor."
 tags: [gta-vi, patch, atualizacao, bugs, ps5, xbox]
 fontes:

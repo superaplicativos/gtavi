@@ -2,6 +2,9 @@
 title: "Rockstar entrega arquivos de desenvolvimento de GTA VI à Biblioteca Nacional da França"
 date: 2026-12-09 06:00:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-arquivos-biblioteca-nacional-franca-acesso-2027.jpg"
+cover_credit: "Imagem: GamesRadar"
+cover_credit_url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/"
 featured: false
 especulacao: false
 cover_text: "Arquivo"
@@ -14,8 +17,12 @@ galeria:
   - pagina: "https://www.keengamer.com/articles/news/rockstar-games-and-justice-donate-gta-6-development-archives-and-original-score-to-frances-national-library/"
     fonte: "KeenGamer"
     legenda: "A cobertura da doação feita em Paris"
+    src: "/assets/img/posts/gta-vi-arquivos-biblioteca-nacional-franca-acesso-2027-1.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
   - prompt: "a Paris library facade at dusk with warm windows, cinematic, no text, no logos"
     legenda: "Imagem ilustrativa de uma biblioteca em Paris"
+    src: "/assets/img/posts/gta-vi-arquivos-biblioteca-nacional-franca-acesso-2027-2.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
 description: "A Rockstar deixou na Biblioteca Nacional da França um HD com documentos e versões de trabalho de GTA VI. Pesquisadores devem ter acesso a partir do início de 2027."
 tags: [gta-vi, rockstar, franca, bnf, justice, arquivos]
 fontes:
