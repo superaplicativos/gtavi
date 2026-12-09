@@ -1,7 +1,11 @@
 # Faixa de "Urgente" que rola no topo do site. 4 a 8 itens curtos (até ~90 caracteres).
 # Atualize todo dia junto com o post novo. `url` é opcional (caminho relativo, sem baseurl).
-updated: "2026-12-08"
+updated: "2026-12-09"
 items:
+  - text: "Patch 1.003.001 de GTA VI: corrige Fully Catered, loja do Joey e autosave"
+    url: /2026/12/09/gta-vi-patch-1-003-001-fully-catered-joey-autosave/
+  - text: "Rockstar entrega arquivos de GTA VI à Biblioteca Nacional da França, acesso em 2027"
+    url: /2026/12/09/gta-vi-arquivos-biblioteca-nacional-franca-acesso-2027/
   - text: "GTA VI sem dardos e boliche: Rockstar diz que faltou tempo para fazer direito"
     url: /2026/12/08/gta-vi-sem-dardos-e-boliche-rockstar-explica/
   - text: "GTA Online avulso por 40 dólares? Vazamento circula, mas Rockstar não confirmou"
@@ -14,7 +18,3 @@ items:
     url: /2026/12/05/gta-vi-pc-o-que-se-sabe-janela-2027-ports-falsos/
   - text: "Glitch de dinheiro em GTA VI: como funciona a bolsa de loot e o risco de patch"
     url: /2026/12/05/gta-vi-glitch-dinheiro-stash-bag-vale-a-pena/
-  - text: "Patch 1.003 de GTA VI tem mudanças fora das notas: roubo mais rápido e modo foto"
-    url: /2026/12/04/gta-vi-patch-1-003-mudancas-escondidas-roubo-modo-foto/
-  - text: "Senha do laptop do Capítulo 3 libera garagem secreta e carro grátis em La Perle"
-    url: /2026/12/04/gta-vi-senha-laptop-capitulo-3-garagem-la-perle-growler/
