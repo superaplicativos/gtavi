@@ -2,6 +2,9 @@
 title: "GTA VI: como funciona o relacionamento de Jason e Lucia e como subir os níveis"
 date: 2026-12-10 07:00:00 -0300
 categoria: dicas
+cover: "/assets/img/posts/gta-vi-relacionamento-jason-lucia-niveis-como-subir.jpg"
+cover_credit: "Imagem: Dexerto"
+cover_credit_url: "https://www.dexerto.com/wikis/gta-6/lucia-and-jason-relationship-how-to-improve-their-bond/"
 featured: true
 especulacao: false
 cover_text: "Casal"
@@ -13,8 +16,14 @@ cover_prompt: "couple silhouettes driving a convertible on a Florida coastal roa
 galeria:
   - busca: "Florida Keys bridge"
     legenda: "As estradas da Flórida que inspiram Leonida, cenário de muita missão em dupla"
+    src: "/assets/img/posts/gta-vi-relacionamento-jason-lucia-niveis-como-subir-1.jpg"
+    credito: "Foto: Sheeba Samuel / CC BY-SA 4.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Bahia_Honda_Rail_Bridge_Florida_Keys.jpg"
   - busca: "Miami skyline night"
     legenda: "Miami à noite, uma das inspirações do mapa do jogo"
+    src: "/assets/img/posts/gta-vi-relacionamento-jason-lucia-niveis-como-subir-2.jpg"
+    credito: "Foto: Dori / CC BY-SA 3.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Downtown_Miami_skyline_20100305.jpg"
 description: "Entenda como o relacionamento de Jason e Lucia funciona em GTA VI, o que faz o nível subir ou cair e quais detalhes ainda aparecem de forma diferente nos guias."
 tags: [gta-vi, jason, lucia, relacionamento, guia, dicas]
 fontes:
