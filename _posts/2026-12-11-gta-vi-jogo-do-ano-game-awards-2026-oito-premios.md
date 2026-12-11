@@ -2,6 +2,9 @@
 title: "GTA VI é o Jogo do Ano no The Game Awards 2026 e leva 8 prêmios: veja todos"
 date: 2026-12-11 07:05:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-jogo-do-ano-game-awards-2026-oito-premios.jpg"
+cover_credit: "Imagem: VGC"
+cover_credit_url: "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
 featured: true
 especulacao: false
 cover_text: "GOTY"
@@ -13,8 +16,14 @@ cover_prompt: "golden trophy on a dark stage with purple and pink neon spotlight
 galeria:
   - busca: "Miami skyline night"
     legenda: "Miami à noite, uma das inspirações visuais de Leonida"
+    src: "/assets/img/posts/gta-vi-jogo-do-ano-game-awards-2026-oito-premios-1.jpg"
+    credito: "Foto: Dori / CC BY-SA 3.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Downtown_Miami_skyline_20100305.jpg"
   - busca: "Florida Keys bridge"
     legenda: "As Keys da Flórida, outra referência real do mapa"
+    src: "/assets/img/posts/gta-vi-jogo-do-ano-game-awards-2026-oito-premios-2.jpg"
+    credito: "Foto: Sheeba Samuel / CC BY-SA 4.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Bahia_Honda_Rail_Bridge_Florida_Keys.jpg"
 description: "GTA VI ganhou Jogo do Ano no The Game Awards 2026, o primeiro troféu desse tipo da Rockstar. Foram 8 vitórias em 9 indicações. Veja a lista e o que ainda é dúvida."
 tags: [gta-vi, the-game-awards, goty, premios, rockstar, jogo-do-ano]
 fontes:

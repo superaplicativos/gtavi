@@ -2,6 +2,9 @@
 title: "Vice City Dreamin: álbum da rádio CircoLoco de GTA VI chega em março de 2027"
 date: 2026-12-11 06:40:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-vice-city-dreamin-album-circoloco-marco-2027.jpg"
+cover_credit: "Imagem: nme.com"
+cover_credit_url: "https://www.nme.com/news/gaming-news/circoloco-records-radio-grand-theft-auto-6-album-release-tracklist-stream-3977995"
 featured: false
 especulacao: false
 cover_text: "Vinil"
@@ -13,8 +16,14 @@ cover_prompt: "dj booth on a neon-lit beach club at sunset, palm trees, vinyl re
 galeria:
   - busca: "Miami Beach nightclub"
     legenda: "Clubes de Miami, o clima da rádio CircoLoco"
+    src: "/assets/img/posts/gta-vi-vice-city-dreamin-album-circoloco-marco-2027-1.jpg"
+    credito: "Foto: Ines Hegedus-Garcia / CC BY 2.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:LIV_Night_Club_-_Fontainebleau,_Miami_Beach,_2011_by_Ines_Hegedus-Garcia.jpg"
   - busca: "Everglades airboat"
     legenda: "Os pântanos da Flórida, outra cara de Leonida"
+    src: "/assets/img/posts/gta-vi-vice-city-dreamin-album-circoloco-marco-2027-2.jpg"
+    credito: "Foto: User:Cacophony / CC BY 2.5 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Everglades-airboat_(cropped).jpg"
 description: "A CircoLoco Records vai lançar em março de 2027 o álbum Vice City Dreamin, com músicas da rádio do jogo. A faixa Addicted, de Larry Latenight, já saiu. Veja o que se sabe."
 tags: [gta-vi, circoloco, vice-city-dreamin, musica, trilha-sonora, radio]
 fontes:
