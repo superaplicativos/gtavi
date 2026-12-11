@@ -1,7 +1,11 @@
 # Faixa de "Urgente" que rola no topo do site. 4 a 8 itens curtos (até ~90 caracteres).
 # Atualize todo dia junto com o post novo. `url` é opcional (caminho relativo, sem baseurl).
-updated: "2026-12-10"
+updated: "2026-12-11"
 items:
+  - text: "GTA VI é Jogo do Ano no The Game Awards 2026 e leva 8 prêmios"
+    url: /2026/12/11/gta-vi-jogo-do-ano-game-awards-2026-oito-premios/
+  - text: "Álbum Vice City Dreamin, da rádio CircoLoco de GTA VI, sai em março de 2027"
+    url: /2026/12/11/gta-vi-vice-city-dreamin-album-circoloco-marco-2027/
   - text: "Relacionamento de Jason e Lucia em GTA VI: como funcionam os 4 níveis"
     url: /2026/12/10/gta-vi-relacionamento-jason-lucia-niveis-como-subir/
   - text: "Patch 1.003.001 de GTA VI: corrige Fully Catered, loja do Joey e autosave"
@@ -14,7 +18,3 @@ items:
     url: /2026/12/07/gta-vi-online-vazamento-40-dolares-avulso-o-que-se-sabe/
   - text: "Próximo jogo da Rockstar: rumor de L.A. Noire 2 volta, ex-diretor duvida de Red Dead 3"
     url: /2026/12/07/rockstar-proximo-jogo-la-noire-2-rumor-depois-de-gta-vi/
-  - text: "Trilha original de GTA VI feita pelo Justice chega dia 11 de dezembro"
-    url: /2026/12/06/gta-vi-trilha-original-justice-11-de-dezembro-o-que-esperar/
-  - text: "GTA VI no PC: o que é fato, o que é rumor e por que os downloads são perigosos"
-    url: /2026/12/05/gta-vi-pc-o-que-se-sabe-janela-2027-ports-falsos/
