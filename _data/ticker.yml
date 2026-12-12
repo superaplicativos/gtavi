@@ -1,7 +1,11 @@
 # Faixa de "Urgente" que rola no topo do site. 4 a 8 itens curtos (até ~90 caracteres).
 # Atualize todo dia junto com o post novo. `url` é opcional (caminho relativo, sem baseurl).
-updated: "2026-12-11"
+updated: "2026-12-12"
 items:
+  - text: "Iraque proíbe a venda de GTA VI e ameaça lojas com multa de 30 milhões de dinares"
+    url: /2026/12/12/gta-vi-proibido-no-iraque-multa-30-milhoes-dinares/
+  - text: "Neve em GTA VI? Modder liga clima escondido e fãs apostam em evento de Natal (rumor)"
+    url: /2026/12/12/gta-vi-neve-arquivos-modder-evento-natal-rumor/
   - text: "GTA VI é Jogo do Ano no The Game Awards 2026 e leva 8 prêmios"
     url: /2026/12/11/gta-vi-jogo-do-ano-game-awards-2026-oito-premios/
   - text: "Álbum Vice City Dreamin, da rádio CircoLoco de GTA VI, sai em março de 2027"
@@ -14,7 +18,3 @@ items:
     url: /2026/12/09/gta-vi-arquivos-biblioteca-nacional-franca-acesso-2027/
   - text: "GTA VI sem dardos e boliche: Rockstar diz que faltou tempo para fazer direito"
     url: /2026/12/08/gta-vi-sem-dardos-e-boliche-rockstar-explica/
-  - text: "GTA Online avulso por 40 dólares? Vazamento circula, mas Rockstar não confirmou"
-    url: /2026/12/07/gta-vi-online-vazamento-40-dolares-avulso-o-que-se-sabe/
-  - text: "Próximo jogo da Rockstar: rumor de L.A. Noire 2 volta, ex-diretor duvida de Red Dead 3"
-    url: /2026/12/07/rockstar-proximo-jogo-la-noire-2-rumor-depois-de-gta-vi/
