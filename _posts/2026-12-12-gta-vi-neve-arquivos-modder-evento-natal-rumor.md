@@ -2,6 +2,9 @@
 title: "Neve em GTA VI? Modder liga clima escondido nos arquivos e fãs apostam em evento de Natal"
 date: 2026-12-12 06:00:00 -0300
 categoria: descobertas
+cover: "/assets/img/posts/gta-vi-neve-arquivos-modder-evento-natal-rumor.jpg"
+cover_credit: "Imagem: GamesRadar"
+cover_credit_url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/"
 featured: false
 especulacao: true
 cover_text: "Neve"
@@ -13,8 +16,13 @@ cover_prompt: "a neon-lit tropical beach city at night with light snow falling o
 galeria:
   - prompt: "palm trees covered with a thin layer of snow on a sunny city avenue, surreal winter scene, cinematic, no text"
     legenda: "Ilustração criada por IA: como seria a neve em um lugar tropical"
+    src: "/assets/img/posts/gta-vi-neve-arquivos-modder-evento-natal-rumor-1.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
   - busca: "Miami skyline night"
     legenda: "Miami, uma das inspirações de Vice City, onde neve nunca cai"
+    src: "/assets/img/posts/gta-vi-neve-arquivos-modder-evento-natal-rumor-2.jpg"
+    credito: "Foto: Dori / CC BY-SA 3.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Downtown_Miami_skyline_20100305.jpg"
 description: "Um modder mostrou Vice City coberta de neve em GTA VI usando um menu de mods em PS5 modificado. A Rockstar não confirmou nada, mas fãs já apostam em um evento de fim de ano."
 tags: [gta-vi, neve, modder, arquivos, natal, rumor]
 fontes:

@@ -2,6 +2,9 @@
 title: "Iraque proíbe a venda de GTA VI e ameaça lojas com multa de 30 milhões de dinares"
 date: 2026-12-12 07:00:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-proibido-no-iraque-multa-30-milhoes-dinares.jpg"
+cover_credit: "Imagem: rockstarreport.com"
+cover_credit_url: "https://rockstarreport.com/news/iraq-bans-gta-6-sales-fines"
 featured: true
 especulacao: false
 cover_text: "Iraque"
@@ -13,8 +16,14 @@ cover_prompt: "a closed shop window with a glowing neon sign in a night city, a 
 galeria:
   - busca: "Miami Beach Ocean Drive night"
     legenda: "Leonida é inspirada na Flórida, mas o jogo não vai circular em todo lugar"
+    src: "/assets/img/posts/gta-vi-proibido-no-iraque-multa-30-milhoes-dinares-1.jpg"
+    credito: "Foto: Photograph: Radomianin / Public domain via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg"
   - busca: "Florida Keys bridge"
     legenda: "A estrada das Keys, uma das inspirações do mapa de GTA VI"
+    src: "/assets/img/posts/gta-vi-proibido-no-iraque-multa-30-milhoes-dinares-2.jpg"
+    credito: "Foto: Sheeba Samuel / CC BY-SA 4.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Bahia_Honda_Rail_Bridge_Florida_Keys.jpg"
 description: "O Iraque proibiu a venda e a distribuição de GTA VI por conteúdo violento. Lojas que insistirem podem pagar 30 milhões de dinares por infração. Veja o que muda e o que ainda não se sabe."
 tags: [gta-vi, iraque, proibicao, censura, rockstar, venda]
 fontes:
