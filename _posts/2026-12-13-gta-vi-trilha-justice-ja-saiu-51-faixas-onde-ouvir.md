@@ -2,6 +2,9 @@
 title: "Trilha de GTA VI feita pelo Justice já saiu: 51 faixas, 3 horas de música e onde ouvir"
 date: 2026-12-13 07:07:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-trilha-justice-ja-saiu-51-faixas-onde-ouvir.png"
+cover_credit: "Imagem: GAMINGbible"
+cover_credit_url: "https://www.gamingbible.com/features/gta-6-original-score-justice-829549-20261211"
 featured: true
 especulacao: false
 cover_text: "Justice"
@@ -13,8 +16,14 @@ cover_prompt: "vinyl record and headphones on a neon-lit Miami balcony at night,
 galeria:
   - busca: "Ocean Drive Miami Beach neon"
     legenda: "Neon e noite quente: o clima que a trilha tenta passar"
+    src: "/assets/img/posts/gta-vi-trilha-justice-ja-saiu-51-faixas-onde-ouvir-1.jpg"
+    credito: "Foto: Photograph: Radomianin / Public domain via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg"
   - busca: "Everglades airboat"
     legenda: "Os pântanos da Flórida, inspiração para a Leonida do jogo"
+    src: "/assets/img/posts/gta-vi-trilha-justice-ja-saiu-51-faixas-onde-ouvir-2.jpg"
+    credito: "Foto: User:Cacophony / CC BY 2.5 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Everglades-airboat_(cropped).jpg"
 description: "A trilha original de GTA VI, assinada pela dupla francesa Justice, saiu em 11 de dezembro. Veja quantas faixas tem, quem participa, onde ouvir e a diferença para o álbum The Album."
 tags: [gta-vi, trilha-sonora, justice, musica, original-score, streaming]
 fontes:
