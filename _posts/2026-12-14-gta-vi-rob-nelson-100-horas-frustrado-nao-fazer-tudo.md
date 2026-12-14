@@ -2,6 +2,9 @@
 title: "Nem o chefe da Rockstar North viu tudo em GTA VI: Rob Nelson passou de 100 horas e ainda ficou frustrado"
 date: 2026-12-14 07:00:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-rob-nelson-100-horas-frustrado-nao-fazer-tudo.jpg"
+cover_credit: "Imagem: Dexerto"
+cover_credit_url: "https://www.dexerto.com/gta/rockstar-boss-couldnt-do-everything-he-wanted-in-gta-6-even-after-100-hours-3436336/"
 featured: true
 especulacao: false
 cover_text: "100h"
@@ -14,8 +17,13 @@ galeria:
   - pagina: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-left-rockstar-boss-rob-nelson-slightly-frustrated-during-playthroughs-because-even-after-100-hours-he-couldnt-do-everything-he-wanted/"
     fonte: "GamesRadar"
     legenda: "A entrevista de Rob Nelson ao GamesRadar deu o que falar entre os fãs"
+    src: "/assets/img/posts/gta-vi-rob-nelson-100-horas-frustrado-nao-fazer-tudo-1.jpg"
+    credito: "Imagem: GamesRadar"
+    credito_url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-left-rockstar-boss-rob-nelson-slightly-frustrated-during-playthroughs-because-even-after-100-hours-he-couldnt-do-everything-he-wanted/"
   - busca: "Florida Keys bridge"
     legenda: "Estradas como as dos Keys, na Flórida, inspiram o mundo aberto de Leonida"
+    src: "/assets/img/posts/gta-vi-rob-nelson-100-horas-frustrado-nao-fazer-tudo-2.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
 description: "Rob Nelson, chefe da Rockstar North, disse que jogou GTA VI por mais de 100 horas e ainda ficou um pouco frustrado por não fazer tudo o que queria. Entenda o que isso significa."
 tags: [gta-vi, rob-nelson, rockstar-north, duracao, entrevista, mundo-aberto]
 fontes:

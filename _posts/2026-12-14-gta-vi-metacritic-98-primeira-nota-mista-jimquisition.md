@@ -2,6 +2,9 @@
 title: "GTA VI cai para 98 no Metacritic depois da primeira nota mista e perde a liderança para Ocarina of Time"
 date: 2026-12-14 08:00:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-metacritic-98-primeira-nota-mista-jimquisition.jpg"
+cover_credit: "Imagem: TheGamer"
+cover_credit_url: "https://www.thegamer.com/grand-theft-auto-6-metacritic-score-drops-98/"
 featured: false
 especulacao: false
 cover_text: "98"
@@ -14,8 +17,14 @@ galeria:
   - pagina: "https://opencritic.com/news/41344/gta-6-metacritic-score-drops-following-new-review-as-game-loses-top-spot"
     fonte: "OpenCritic"
     legenda: "A notícia da queda de nota repercutiu em vários portais"
+    src: "/assets/img/posts/gta-vi-metacritic-98-primeira-nota-mista-jimquisition-1.jpg"
+    credito: "Imagem: OpenCritic"
+    credito_url: "https://opencritic.com/news/41344/gta-6-metacritic-score-drops-following-new-review-as-game-loses-top-spot"
   - busca: "Miami skyline night"
     legenda: "Miami à noite, uma das inspirações do mapa de GTA VI"
+    src: "/assets/img/posts/gta-vi-metacritic-98-primeira-nota-mista-jimquisition-2.jpg"
+    credito: "Foto: Dori / CC BY-SA 3.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Downtown_Miami_skyline_20100305.jpg"
 description: "A primeira nota mista de GTA VI, um 7 de 10 do Jimquisition, derrubou a média de 99 para 98 no Metacritic do PS5. Veja o que mudou, o que foi criticado e o que isso significa."
 tags: [gta-vi, metacritic, nota, review, jimquisition, ocarina-of-time]
 fontes:
