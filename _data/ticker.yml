@@ -1,7 +1,11 @@
 # Faixa de "Urgente" que rola no topo do site. 4 a 8 itens curtos (até ~90 caracteres).
 # Atualize todo dia junto com o post novo. `url` é opcional (caminho relativo, sem baseurl).
-updated: "2026-12-13"
+updated: "2026-12-14"
 items:
+  - text: "Chefe da Rockstar North jogou GTA VI por mais de 100 horas e ainda ficou frustrado"
+    url: /2026/12/14/gta-vi-rob-nelson-100-horas-frustrado-nao-fazer-tudo/
+  - text: "GTA VI cai para 98 no Metacritic após primeira nota mista e perde topo para Ocarina"
+    url: /2026/12/14/gta-vi-metacritic-98-primeira-nota-mista-jimquisition/
   - text: "Trilha de GTA VI do Justice já saiu: 51 faixas e 3 horas de música"
     url: /2026/12/13/gta-vi-trilha-justice-ja-saiu-51-faixas-onde-ouvir/
   - text: "Iraque proíbe a venda de GTA VI e ameaça lojas com multa de 30 milhões de dinares"
@@ -14,7 +18,3 @@ items:
     url: /2026/12/11/gta-vi-vice-city-dreamin-album-circoloco-marco-2027/
   - text: "Relacionamento de Jason e Lucia em GTA VI: como funcionam os 4 níveis"
     url: /2026/12/10/gta-vi-relacionamento-jason-lucia-niveis-como-subir/
-  - text: "Patch 1.003.001 de GTA VI: corrige Fully Catered, loja do Joey e autosave"
-    url: /2026/12/09/gta-vi-patch-1-003-001-fully-catered-joey-autosave/
-  - text: "Rockstar entrega arquivos de GTA VI à Biblioteca Nacional da França, acesso em 2027"
-    url: /2026/12/09/gta-vi-arquivos-biblioteca-nacional-franca-acesso-2027/
