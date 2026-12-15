@@ -1,7 +1,9 @@
 # Faixa de "Urgente" que rola no topo do site. 4 a 8 itens curtos (até ~90 caracteres).
 # Atualize todo dia junto com o post novo. `url` é opcional (caminho relativo, sem baseurl).
-updated: "2026-12-14"
+updated: "2026-12-15"
 items:
+  - text: "Preso ou caindo do mapa em GTA VI? Veja o que fazer e os bugs que a comunidade achou"
+    url: /2026/12/15/gta-vi-personagem-preso-caindo-do-mapa-o-que-fazer/
   - text: "Chefe da Rockstar North jogou GTA VI por mais de 100 horas e ainda ficou frustrado"
     url: /2026/12/14/gta-vi-rob-nelson-100-horas-frustrado-nao-fazer-tudo/
   - text: "GTA VI cai para 98 no Metacritic após primeira nota mista e perde topo para Ocarina"
@@ -16,5 +18,3 @@ items:
     url: /2026/12/11/gta-vi-jogo-do-ano-game-awards-2026-oito-premios/
   - text: "Álbum Vice City Dreamin, da rádio CircoLoco de GTA VI, sai em março de 2027"
     url: /2026/12/11/gta-vi-vice-city-dreamin-album-circoloco-marco-2027/
-  - text: "Relacionamento de Jason e Lucia em GTA VI: como funcionam os 4 níveis"
-    url: /2026/12/10/gta-vi-relacionamento-jason-lucia-niveis-como-subir/
