@@ -2,6 +2,9 @@
 title: "GTA VI: personagem preso ou caindo do mapa? O que fazer e quais bugs a comunidade achou"
 date: 2026-12-15 07:00:00 -0300
 categoria: dicas
+cover: "/assets/img/posts/gta-vi-personagem-preso-caindo-do-mapa-o-que-fazer.jpg"
+cover_credit: "Imagem: thedroidguy.com"
+cover_credit_url: "https://thedroidguy.com/gta-6-stuck-fell-through-map-1293000"
 featured: true
 especulacao: false
 cover_text: "Bug"
@@ -14,8 +17,14 @@ galeria:
   - pagina: "https://www.ibtimes.co.uk/gta-6-patch-chapter-3-softlock-red-barn-exploit-1834362"
     fonte: "IBTimes"
     legenda: "Bugs de progressão foram o foco dos primeiros patches"
+    src: "/assets/img/posts/gta-vi-personagem-preso-caindo-do-mapa-o-que-fazer-1.png"
+    credito: "Imagem: IBTimes"
+    credito_url: "https://www.ibtimes.co.uk/gta-6-patch-chapter-3-softlock-red-barn-exploit-1834362"
   - busca: "Everglades airboat"
     legenda: "O interior de Leonida é inspirado nos pântanos da Flórida"
+    src: "/assets/img/posts/gta-vi-personagem-preso-caindo-do-mapa-o-que-fazer-2.jpg"
+    credito: "Foto: User:Cacophony / CC BY 2.5 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Everglades-airboat_(cropped).jpg"
 description: "Ficou preso ou caiu pelo chão em GTA VI? Veja o que fazer passo a passo, o que o patch 1.003 corrigiu e quais bugs a comunidade encontrou, como o avião infinito e o caminhão lançado."
 tags: [gta-vi, bug, glitch, dicas, patch, guia]
 fontes:
