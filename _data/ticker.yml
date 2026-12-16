@@ -1,7 +1,11 @@
 # Faixa de "Urgente" que rola no topo do site. 4 a 8 itens curtos (até ~90 caracteres).
 # Atualize todo dia junto com o post novo. `url` é opcional (caminho relativo, sem baseurl).
-updated: "2026-12-15"
+updated: "2026-12-16"
 items:
+  - text: "Take-Two pede ao GitHub para derrubar mais 12 projetos de GTA VI para PC"
+    url: /2026/12/16/gta-vi-take-two-nova-onda-dmca-12-repositorios-port-pc/
+  - text: "App DubPlay dubla GTA VI pelo celular, mas ainda sem pacote em português"
+    url: /2026/12/16/gta-vi-dubplay-app-dublagem-fas-ps5-xbox-portugues/
   - text: "Preso ou caindo do mapa em GTA VI? Veja o que fazer e os bugs que a comunidade achou"
     url: /2026/12/15/gta-vi-personagem-preso-caindo-do-mapa-o-que-fazer/
   - text: "Chefe da Rockstar North jogou GTA VI por mais de 100 horas e ainda ficou frustrado"
@@ -14,7 +18,3 @@ items:
     url: /2026/12/12/gta-vi-proibido-no-iraque-multa-30-milhoes-dinares/
   - text: "Neve em GTA VI? Modder liga clima escondido e fãs apostam em evento de Natal (rumor)"
     url: /2026/12/12/gta-vi-neve-arquivos-modder-evento-natal-rumor/
-  - text: "GTA VI é Jogo do Ano no The Game Awards 2026 e leva 8 prêmios"
-    url: /2026/12/11/gta-vi-jogo-do-ano-game-awards-2026-oito-premios/
-  - text: "Álbum Vice City Dreamin, da rádio CircoLoco de GTA VI, sai em março de 2027"
-    url: /2026/12/11/gta-vi-vice-city-dreamin-album-circoloco-marco-2027/
