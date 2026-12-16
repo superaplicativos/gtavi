@@ -2,6 +2,9 @@
 title: "App DubPlay promete dublar GTA VI no celular, mas ainda não tem português"
 date: 2026-12-16 06:30:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-dubplay-app-dublagem-fas-ps5-xbox-portugues.jpg"
+cover_credit: "Imagem: Netzwelt"
+cover_credit_url: "https://www.netzwelt.de/news/262075-gta-6-deutscher-sprachausgabe-fans-gratis-app-dubplay-bringt-ps5-xbox.html"
 featured: false
 especulacao: false
 cover_text: "Dublagem"
@@ -15,6 +18,8 @@ galeria:
     legenda: "As vozes de GTA VI são só em inglês, o que muda é a legenda"
   - busca: "Everglades airboat"
     legenda: "O app lê a legenda e fala em outro idioma, sem mexer no jogo"
+    src: "/assets/img/posts/gta-vi-dubplay-app-dublagem-fas-ps5-xbox-portugues-2.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
 description: "Um app de fãs chamado DubPlay lê as legendas de GTA VI e fala em outro idioma pelo celular. Veja como funciona, quanto custa e por que o português ainda não está na lista."
 tags: [gta-vi, dublagem, dubplay, idiomas, legendas, app]
 fontes:

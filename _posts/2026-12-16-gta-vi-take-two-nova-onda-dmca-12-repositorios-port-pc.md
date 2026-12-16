@@ -2,6 +2,9 @@
 title: "Take-Two abre nova onda de DMCA contra 12 projetos de GTA VI para PC no GitHub"
 date: 2026-12-16 07:00:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-take-two-nova-onda-dmca-12-repositorios-port-pc.jpg"
+cover_credit: "Imagem: TechPowerUp"
+cover_credit_url: "https://www.techpowerup.com/355468/victory-falls-in-take-twos-latest-dmca-wave-against-gta-6-pc-ports-total-nears-14-000"
 featured: true
 especulacao: false
 cover_text: "DMCA"
@@ -13,8 +16,12 @@ cover_prompt: "a glowing computer monitor in a dark room showing a padlock over 
 galeria:
   - busca: "Miami Beach Ocean Drive night"
     legenda: "Leonida é inspirada na Flórida, mas GTA VI segue só no PS5 e no Xbox Series"
+    src: "/assets/img/posts/gta-vi-take-two-nova-onda-dmca-12-repositorios-port-pc-1.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
   - busca: "Florida Keys bridge"
     legenda: "Sem versão oficial para PC, os fãs ficam esperando o anúncio da Rockstar"
+    src: "/assets/img/posts/gta-vi-take-two-nova-onda-dmca-12-repositorios-port-pc-2.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
 description: "A Take-Two pediu ao GitHub que derrube mais 12 projetos de fãs que tentam rodar GTA VI no PC. Veja o que são, por que a empresa reage e o risco dos downloads falsos."
 tags: [gta-vi, pc, take-two, dmca, github, port-nao-oficial]
 fontes:
