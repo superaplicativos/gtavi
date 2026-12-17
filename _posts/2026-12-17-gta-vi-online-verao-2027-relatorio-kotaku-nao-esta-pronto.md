@@ -2,6 +2,9 @@
 title: "GTA Online de GTA VI só no verão de 2027? Relatório diz que o modo ainda não está pronto"
 date: 2026-12-17 07:00:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-online-verao-2027-relatorio-kotaku-nao-esta-pronto.jpg"
+cover_credit: "Imagem: Dexerto"
+cover_credit_url: "https://dexerto.com/gta/gta-6-online-reportedly-still-in-development-and-wont-arrive-until-at-least-summer-2027-3435476/"
 featured: true
 especulacao: true
 cover_text: "2027"
@@ -14,8 +17,13 @@ galeria:
   - pagina: "https://www.nme.com/news/gaming-news/grand-theft-auto-6-online-release-date-2027-report-summer-3979088"
     fonte: "NME"
     legenda: "A matéria do NME sobre o relatório do online de GTA VI"
+    src: "/assets/img/posts/gta-vi-online-verao-2027-relatorio-kotaku-nao-esta-pronto-1.jpg"
+    credito: "Imagem: NME"
+    credito_url: "https://www.nme.com/news/gaming-news/grand-theft-auto-6-online-release-date-2027-report-summer-3979088"
   - busca: "Miami skyline night"
     legenda: "Miami à noite, uma das inspirações visuais de Vice City"
+    src: "/assets/img/posts/gta-vi-online-verao-2027-relatorio-kotaku-nao-esta-pronto-2.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
 description: "Um relatório diz que o online de GTA VI ainda está em desenvolvimento e deve chegar só no verão de 2027, talvez em beta. A Rockstar não confirmou nada. Veja o que se sabe."
 tags: [gta-vi, gta-online, multiplayer, rumor, 2027, kotaku]
 fontes:

@@ -16,6 +16,8 @@ cover_prompt: "a smartphone leaning on a console controller in front of a TV wit
 galeria:
   - busca: "Miami skyline night"
     legenda: "As vozes de GTA VI são só em inglês, o que muda é a legenda"
+    src: "/assets/img/posts/gta-vi-dubplay-app-dublagem-fas-ps5-xbox-portugues-1.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
   - busca: "Everglades airboat"
     legenda: "O app lê a legenda e fala em outro idioma, sem mexer no jogo"
     src: "/assets/img/posts/gta-vi-dubplay-app-dublagem-fas-ps5-xbox-portugues-2.jpg"
