@@ -2,6 +2,9 @@
 title: "GTA VI: o quarto secreto da Evergreen Cabin e o enigma dos quatro cavalos, o que se sabe"
 date: 2026-12-18 07:00:00 -0300
 categoria: easter-eggs
+cover: "/assets/img/posts/gta-vi-quarto-secreto-evergreen-cabin-codigo-7304-estatua-cavalos.jpg"
+cover_credit: "Imagem: RockstarINTEL"
+cover_credit_url: "https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/"
 featured: true
 especulacao: false
 cover_text: "Quarto Secreto"
@@ -14,8 +17,12 @@ galeria:
   - pagina: "https://games.gg/grand-theft-auto-vi/guides/four-horses-monument-puzzle-solution-rewards-grand-theft-auto-6/"
     fonte: "Games.gg"
     legenda: "O monumento dos quatro cavalos, ponto de partida do enigma"
+    src: "/assets/img/posts/gta-vi-quarto-secreto-evergreen-cabin-codigo-7304-estatua-cavalos-1.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
   - busca: "Florida lake cabin forest"
     legenda: "Lagos e cabanas da Flórida, inspiração para o clima de Leonida"
+    src: "/assets/img/posts/gta-vi-quarto-secreto-evergreen-cabin-codigo-7304-estatua-cavalos-2.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
 description: "Fãs resolveram o enigma dos quatro cavalos de GTA VI e abriram um quarto secreto na Evergreen Cabin. Veja o código, os pré-requisitos e o que ainda ninguém explicou."
 tags: [gta-vi, easter-egg, enigma, evergreen-cabin, tallaloko, misterio]
 fontes:
