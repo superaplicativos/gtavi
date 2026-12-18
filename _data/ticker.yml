@@ -1,7 +1,9 @@
 # Faixa de "Urgente" que rola no topo do site. 4 a 8 itens curtos (até ~90 caracteres).
 # Atualize todo dia junto com o post novo. `url` é opcional (caminho relativo, sem baseurl).
-updated: "2026-12-17"
+updated: "2026-12-18"
 items:
+  - text: "Enigma dos quatro cavalos de GTA VI abre quarto secreto na Evergreen Cabin: código 7304"
+    url: /2026/12/18/gta-vi-quarto-secreto-evergreen-cabin-codigo-7304-estatua-cavalos/
   - text: "Online de GTA VI só no verão de 2027? Relatório diz que o modo ainda não está pronto"
     url: /2026/12/17/gta-vi-online-verao-2027-relatorio-kotaku-nao-esta-pronto/
   - text: "Take-Two pede ao GitHub para derrubar mais 12 projetos de GTA VI para PC"
@@ -16,5 +18,3 @@ items:
     url: /2026/12/14/gta-vi-metacritic-98-primeira-nota-mista-jimquisition/
   - text: "Trilha de GTA VI do Justice já saiu: 51 faixas e 3 horas de música"
     url: /2026/12/13/gta-vi-trilha-justice-ja-saiu-51-faixas-onde-ouvir/
-  - text: "Iraque proíbe a venda de GTA VI e ameaça lojas com multa de 30 milhões de dinares"
-    url: /2026/12/12/gta-vi-proibido-no-iraque-multa-30-milhoes-dinares/
