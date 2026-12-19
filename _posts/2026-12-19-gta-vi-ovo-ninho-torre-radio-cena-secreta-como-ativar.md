@@ -2,6 +2,9 @@
 title: "GTA VI: o ovo no topo da torre de rádio e a cena secreta, como ativar"
 date: 2026-12-19 07:00:00 -0300
 categoria: easter-eggs
+cover: "/assets/img/posts/gta-vi-ovo-ninho-torre-radio-cena-secreta-como-ativar.jpg"
+cover_credit: "Imagem: Dexerto"
+cover_credit_url: "https://www.dexerto.com/wikis/gta-6/easter-eggs/easter-egg-nest-easter-egg/"
 featured: true
 especulacao: false
 cover_text: "Ovo Secreto"
@@ -14,8 +17,13 @@ galeria:
   - pagina: "https://www.balls.ie/gaming/gta-6-where-to-find-the-easter-egg-nest-on-top-of-a-radio-tower-668077"
     fonte: "Balls.ie"
     legenda: "O ninho com ovos pintados no alto da torre"
+    src: "/assets/img/posts/gta-vi-ovo-ninho-torre-radio-cena-secreta-como-ativar-1.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
   - busca: "Florida communications tower"
     legenda: "Torres de rádio como as da Flórida, que inspira Leonida"
+    src: "/assets/img/posts/gta-vi-ovo-ninho-torre-radio-cena-secreta-como-ativar-2.jpg"
+    credito: "Foto: DanTD / CC BY 4.0 via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Red_%26_White_Communications_Tower_on_US_129;_Levy_Co,_FL.jpg"
 description: "Jogadores acharam um ninho com ovos pintados no topo de uma torre de rádio de GTA VI. Jogar um ovo lá de cima dispara uma cena secreta. Veja o passo a passo e o que os guias divergem."
 tags: [gta-vi, easter-egg, torre-de-radio, ovo, cena-secreta, guia]
 fontes:
