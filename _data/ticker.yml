@@ -1,7 +1,9 @@
 # Faixa de "Urgente" que rola no topo do site. 4 a 8 itens curtos (até ~90 caracteres).
 # Atualize todo dia junto com o post novo. `url` é opcional (caminho relativo, sem baseurl).
-updated: "2026-12-18"
+updated: "2026-12-19"
 items:
+  - text: "Ovo no topo da torre de rádio de GTA VI dispara cena secreta: veja como ativar"
+    url: /2026/12/19/gta-vi-ovo-ninho-torre-radio-cena-secreta-como-ativar/
   - text: "Enigma dos quatro cavalos de GTA VI abre quarto secreto na Evergreen Cabin: código 7304"
     url: /2026/12/18/gta-vi-quarto-secreto-evergreen-cabin-codigo-7304-estatua-cavalos/
   - text: "Online de GTA VI só no verão de 2027? Relatório diz que o modo ainda não está pronto"
@@ -16,5 +18,3 @@ items:
     url: /2026/12/14/gta-vi-rob-nelson-100-horas-frustrado-nao-fazer-tudo/
   - text: "GTA VI cai para 98 no Metacritic após primeira nota mista e perde topo para Ocarina"
     url: /2026/12/14/gta-vi-metacritic-98-primeira-nota-mista-jimquisition/
-  - text: "Trilha de GTA VI do Justice já saiu: 51 faixas e 3 horas de música"
-    url: /2026/12/13/gta-vi-trilha-justice-ja-saiu-51-faixas-onde-ouvir/
