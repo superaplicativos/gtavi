@@ -2,6 +2,9 @@
 title: "GTA VI é o maior lançamento da história dos EUA, diz Circana, e ajuda o mercado a bater recorde"
 date: 2026-12-20 07:10:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-maior-lancamento-da-historia-nos-eua-circana-novembro.jpg"
+cover_credit: "Imagem: pushsquare.com"
+cover_credit_url: "https://pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa"
 featured: true
 especulacao: false
 cover_text: "Recorde"
@@ -15,6 +18,8 @@ galeria:
     legenda: "Ocean Drive, em Miami Beach, uma das inspirações visuais de Leonida"
   - busca: "Florida Keys bridge"
     legenda: "A estrada sobre o mar nas Keys, outro cenário que lembra o jogo"
+    src: "/assets/img/posts/gta-vi-maior-lancamento-da-historia-nos-eua-circana-novembro-2.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
 description: "A Circana diz que GTA VI fez o maior lançamento da história dos EUA em vendas em dólares. O jogo liderou novembro e o mercado inteiro bateu recorde. Veja os números."
 tags: [gta-vi, vendas, circana, estados-unidos, recorde, mercado]
 fontes:

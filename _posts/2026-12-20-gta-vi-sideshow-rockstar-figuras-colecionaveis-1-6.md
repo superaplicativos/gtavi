@@ -2,6 +2,9 @@
 title: "Sideshow e Rockstar anunciam figuras oficiais de GTA VI, mas ainda não dizem quais personagens"
 date: 2026-12-20 06:40:00 -0300
 categoria: noticias
+cover: "/assets/img/posts/gta-vi-sideshow-rockstar-figuras-colecionaveis-1-6.jpg"
+cover_credit: "Imagem: gtaboom.com"
+cover_credit_url: "https://www.gtaboom.com/sideshow-is-making-official-gta-6-sixth-scale-figures-with-rockstar-games-dafe"
 featured: false
 especulacao: false
 cover_text: "Figuras"
@@ -13,8 +16,13 @@ cover_prompt: "collector shelf with a sixth scale action figure silhouette under
 galeria:
   - busca: "Miami Beach Ocean Drive night"
     legenda: "Miami Beach à noite, o clima que os fãs esperam ver nas figuras"
+    src: "/assets/img/posts/gta-vi-sideshow-rockstar-figuras-colecionaveis-1-6-1.jpg"
+    credito: "Foto: Photograph: Radomianin / Public domain via Wikimedia Commons"
+    credito_url: "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg"
   - busca: "Everglades airboat"
     legenda: "Os pântanos da Flórida, inspiração para o mapa de Leonida"
+    src: "/assets/img/posts/gta-vi-sideshow-rockstar-figuras-colecionaveis-1-6-2.jpg"
+    credito: "Imagem ilustrativa gerada por IA"
 description: "A Sideshow Collectibles e a Rockstar vão lançar uma linha oficial de figuras 1/6 de GTA VI. Ainda não há personagens, preços nem data. Veja o que já se sabe e o que é só rumor."
 tags: [gta-vi, sideshow, colecionaveis, figuras, merchandising, rockstar]
 fontes:
