@@ -1,7 +1,11 @@
 # Faixa de "Urgente" que rola no topo do site. 4 a 8 itens curtos (até ~90 caracteres).
 # Atualize todo dia junto com o post novo. `url` é opcional (caminho relativo, sem baseurl).
-updated: "2026-12-19"
+updated: "2026-12-20"
 items:
+  - text: "GTA VI é o maior lançamento da história dos EUA, diz Circana, e mercado bate recorde"
+    url: /2026/12/20/gta-vi-maior-lancamento-da-historia-nos-eua-circana-novembro/
+  - text: "Sideshow e Rockstar anunciam figuras oficiais de GTA VI, sem personagens definidos"
+    url: /2026/12/20/gta-vi-sideshow-rockstar-figuras-colecionaveis-1-6/
   - text: "Ovo no topo da torre de rádio de GTA VI dispara cena secreta: veja como ativar"
     url: /2026/12/19/gta-vi-ovo-ninho-torre-radio-cena-secreta-como-ativar/
   - text: "Enigma dos quatro cavalos de GTA VI abre quarto secreto na Evergreen Cabin: código 7304"
@@ -14,7 +18,3 @@ items:
     url: /2026/12/16/gta-vi-dubplay-app-dublagem-fas-ps5-xbox-portugues/
   - text: "Preso ou caindo do mapa em GTA VI? Veja o que fazer e os bugs que a comunidade achou"
     url: /2026/12/15/gta-vi-personagem-preso-caindo-do-mapa-o-que-fazer/
-  - text: "Chefe da Rockstar North jogou GTA VI por mais de 100 horas e ainda ficou frustrado"
-    url: /2026/12/14/gta-vi-rob-nelson-100-horas-frustrado-nao-fazer-tudo/
-  - text: "GTA VI cai para 98 no Metacritic após primeira nota mista e perde topo para Ocarina"
-    url: /2026/12/14/gta-vi-metacritic-98-primeira-nota-mista-jimquisition/
